@@ -1,0 +1,4 @@
+--- Insert sequence: 3 1 0 2 8 6 5 9 ---
+preorder:  3 1 0 2 8 6 5 9 
+inorder:   0 1 2 3 5 6 8 9 
+deltree: deleted 8 nodes

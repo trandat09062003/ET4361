@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+a.out
+*.exe
+
+# Local binaries (assignment builds)
+exercise1_linked_list
+exercise2_bst
+
+# Compiled executables in assignment folders
+ass1/ex[1-7]
+ass1/page2 ass1/4
+ass2/ex[1-5]
+ass3/to_upper
